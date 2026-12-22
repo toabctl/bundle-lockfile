@@ -10,13 +10,13 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@stylistic/eslint-plugin": "5.10.0",
-    "@types/node": "26.6.6",
+    "@stylistic/eslint-plugin": "6.1.0",
+    "@types/node": "26.6.12",
     "esbuild": "0.28.2",
-    "eslint": "10.14.0",
-    "globals": "17.13.0",
-    "oxlint": "1.90.0",
-    "oxlint-tsgolint": "7.0.2005",
-    "typescript": "7.0.2"
+    "eslint": "10.17.0",
+    "globals": "17.15.0",
+    "oxlint": "1.98.0",
+    "oxlint-tsgolint": "7.1.2000",
+    "typescript": "7.1.2"
   }
 }
